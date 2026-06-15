@@ -1,0 +1,42 @@
+/* no content */
+.decision-tracker-main {
+  --decision-listItemBorderRadius: 8px;
+  --decision-listItemMargin: 0 0 12px;
+  --decision-listItemBackground: var(--interactive-normal);
+  --decision-listItemBackground--hover: var(--interactive-hover);
+  --decision-listItemMargin--compact: 0 0 8px;
+  --decision-listItemBoxShadow: none;
+  --decision-headerMargin: 0 0 8px;
+  --decision-headerGap: 4px;
+  --decision-headerFontSize: 18px;
+  --decision-headerFontWeight: 600;
+  --decision-iconSize: 24px;
+  --decision-iconFill: var(--text-normal);
+  --decision-iconFill--accent: #777;
+  --decision-textColor: var(--text-muted);
+  --decision-accentColor: var(--text-accent);
+  --decision-accentColor--active: var(--text-accent-hover);
+  --decision-pageMargin: 0 0 4px;
+  --decision-buttonPadding: 0 5px;
+  --decision-buttonBoxShadow: none;
+  --decision-countPadding: 0 6px;
+  --decision-countBackground: var(--interactive-normal);
+  --decision-countFontSize: 13px;
+  --decision-contentPadding: 8px 12px;
+  --decision-contentPadding--compact: 4px 8px;
+  --decision-countBorderRadius: 4px;
+  --decision-tagBaseColor: var(--text-faint);
+  --decision-tagSubColor: #bbb;
+  --decision-groupMargin: 8px;
+  --decision-contentFontSize: var(--editor-font-size);
+  --decision-searchBackground: var(--background-primary);
+}
+
+.decision-tracker-main button {
+  margin: initial;
+}
+
+.decision-tracker-main p {
+  margin: initial;
+  word-break: break-word;
+}
